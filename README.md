@@ -6,7 +6,7 @@ Sou estudante do **CTeSP em Desenvolvimento Web e Multimédia no IPCA**, apaixon
 - 🌱 Atualmente focado em ecossistemas Web: **JavaScript, TypeScript, Angular e NodeJS**.
 - 💡 Interesses principais: **Front-end Development, UI/UX Design e APIs RESTful**.
 - ⚙️ Adepto de metodologias **Ágeis (Scrum)** e boas práticas de controlo de versões com **Git**.
-- 📫 Onde me podes encontrar: www.linkedin.com/in/luís-silva-a5374038b
+- 📫 Onde me podes encontrar: www.linkedin.com/in/luiscbsilva
 
 ---
 
